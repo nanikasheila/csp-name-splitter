@@ -3,6 +3,12 @@
 
 > **本フレームワークは GitHub Copilot CLI を前提としている。**
 
+## 要求定義書（最初に読む）
+
+このリポジトリの要求は [docs/requirements.md](../docs/requirements.md)、プロジェクト全体の目的・上位要求・制約の正本は
+name-studio の [docs/requirements/README.md](https://github.com/nanikasheila/name-studio/blob/main/docs/requirements/README.md)。
+要求を変える・足すときは、先に要求定義書を直し、同じ PR に入れる。
+
 ## プロジェクト設定
 
 プロジェクト固有の設定は `.github/settings.json` で管理する（スキーマ: `settings.schema.json`）。
