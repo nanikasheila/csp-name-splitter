@@ -1,5 +1,9 @@
 # csp-name-splitter
 
+> [!IMPORTANT]
+> **このツールは引退しました（2026-12-04）。** リポジトリはアーカイブして、読むだけにしています。
+> ネーム用紙の取り込みと CSP の原稿（.clip / .cmc）への書き出しは [Name Studio](https://github.com/nanikasheila/name-studio) が引き継ぎました。CSP の形式の仕様は [csp-format](https://github.com/nanikasheila/csp-format) にあります。
+
 <div align="center">
 
 **CSPネーム分割ツール**
